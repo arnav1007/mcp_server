@@ -1,0 +1,21 @@
+{
+  "name": "mcp-file-search-server",
+  "version": "1.0.0",
+  "description": "MCP server with a tool to search for keywords within files",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
+

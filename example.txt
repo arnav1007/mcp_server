@@ -1,0 +1,8 @@
+This is a sample file for testing the MCP server.
+It contains multiple lines with some keywords.
+The keyword "function" appears here.
+Another line with "function" again.
+This line has no matches.
+Let's test searching for "keyword" in this file.
+The word "test" is also present in this line.
+
